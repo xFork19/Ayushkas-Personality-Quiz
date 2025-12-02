@@ -9,12 +9,12 @@ var q2a2 = document.getElementById(“q2a2”);
 var q3a1 = document.getElementById(“q3a1”);
 var q3a2 = document.getElementById(“q3a2”);
 
-q1a1.addEventListener("Click", summer);
-q1a2.addEventListener("Click", winter);
-q2a1.addEventListener("Click", winter);
-q2a2.addEventListener("Click", summer);
-q3a1.addEventListener("Click", summer);
-q3a2.addEventListener("Click", winter);
+q1a1.addEventListener("click", summer);
+q1a2.addEventListener("click", winter);
+q2a1.addEventListener("click", winter);
+q2a2.addEventListener("click", summer);
+q3a1.addEventListener("click", summer);
+q3a2.addEventListener("click", winter);
 
 function summer(){
   s++;
